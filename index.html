@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Locura por los Meteoritos 🌠</title>
+
+    <!-- Leaflet CSS -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- Estilos personalizados -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>🌍 Locura por los Meteoritos</h1>
+
+    <label for="asteroidSelect">Selecciona un Asteroide:</label>
+    <select id="asteroidSelect">
+      <option value="">Cargando...</option>
+    </select>
+
+    <button id="simulateBtn">Simular Impacto</button>
+
+    <section id="panel">
+      <div id="results">
+        <h3>📊 Resultados del Impacto</h3>
+        <p><strong>Nombre:</strong> <span id="nombre">—</span></p>
+        <p><strong>Diámetro (km):</strong> <span id="diametro">—</span></p>
+        <p><strong>Velocidad (km/s):</strong> <span id="velocidad">—</span></p>
+        <p><strong>Energía (J):</strong> <span id="energia">—</span></p>
+        <p><strong>Magnitud Sísmica:</strong> <span id="magnitud">—</span></p>
+        <p><strong>Diámetro del Cráter (km):</strong> <span id="crater">—</span></p>
+      </div>
+
+      <div id="map"></div>
+    </section>
+
+    <div id="controls">
+      <label><input type="checkbox" id="chkCrater" checked /> 🟠 Cráter</label>
+      <label><input type="checkbox" id="chkOnda" checked /> 🔴 Onda expansiva</label>
+      <label><input type="checkbox" id="chkFuego" checked /> 🟡 Bola de fuego</label>
+      <label><input type="checkbox" id="chkTsunami" checked /> 🔵 Tsunami</label>
+    </div>
+
+    <!-- Librerías -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/p5@1.9.0/lib/p5.min.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
